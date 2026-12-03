@@ -1,5 +1,9 @@
-# This is a simple Python program that adds two numbers and prints the result.
+# Programme de collaboration GitHub - Grasset
+# Modification effectuee par le collaborateur directement dans github
+
 a = 3
 b = 5
-c = (a + b)
-print(c)
+
+c = a + b
+
+print("Resultat de l'addition :", c)
